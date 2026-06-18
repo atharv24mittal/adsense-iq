@@ -1,0 +1,27 @@
+{
+  "features": [
+    "cta_strength",
+    "headline_len_score",
+    "urgency_score",
+    "flesch_norm",
+    "emotion_words",
+    "power_words",
+    "text_density",
+    "has_image",
+    "word_count_norm",
+    "exclaim_count",
+    "number_present",
+    "question_present",
+    "gen_z",
+    "millennials",
+    "parents",
+    "professionals",
+    "high_income",
+    "students"
+  ],
+  "train_auc": 0.7703,
+  "test_auc": 0.7542,
+  "base_click_rate": 0.5056,
+  "n_samples": 120000,
+  "data_source": "120,000 synthetic samples (feature-realistic, logistic ground-truth + noise)"
+}

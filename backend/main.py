@@ -345,6 +345,7 @@ async def explain_creative(body: ExplainIn):
         )
         source = "shap_only_fallback"
     return {"explanation": text, "source": source, "shap_features": shap_feats}
+@app.post("/api/compare")
 async def compare_variants(body: CompareIn):
     tf_a = analyze_text_features(body.headline_a, body.desc_a, body.cta_a)
     tf_b = analyze_text_features(body.headline_b, body.desc_b, body.cta_b)
